@@ -1,6 +1,6 @@
 {
   "metrics": {
-    "commits": 2559,
+    "commits": 2564,
     "totalPagesIndexed": 791933980,
     "ndcg": 10,
     "blogPosts": 14,
@@ -10,15 +10,15 @@
     "incorporationPoints": 0,
     "affiliatedOrgs": 0,
     "bookCommits": 103,
-    "collectedAt": "2026-11-28T09:39:30.507Z",
+    "collectedAt": "2026-11-29T09:41:17.838Z",
     "repos": [
       {
         "label": "mwmbl (backend)",
-        "commits": 2069
+        "commits": 2072
       },
       {
         "label": "front-end (SvelteKit)",
-        "commits": 342
+        "commits": 344
       },
       {
         "label": "book (documentation)",
@@ -31,7 +31,7 @@
     ]
   },
   "points": {
-    "commits": 2559,
+    "commits": 2564,
     "totalPagesIndexed": 1186.5,
     "ndcg": 10000,
     "blogPosts": 1400,
@@ -43,9 +43,9 @@
     "bookCommits": 1030
   },
   "totals": {
-    "current": 18501.5,
+    "current": 18506.5,
     "max": 915000,
-    "percentage": 2.022
+    "percentage": 2.0226
   },
   "goals": {
     "technology": {
@@ -103,5 +103,5 @@
       }
     }
   },
-  "collectedAt": "2026-11-28T09:39:30.507Z"
+  "collectedAt": "2026-11-29T09:41:17.838Z"
 }
